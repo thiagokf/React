@@ -1,0 +1,19 @@
+Dinamica de pastas do react
+
+- gitignore: arquivo git que nao quer q salve no repositorio
+- eslint: configuracao do linter(organizador de codigo)
+- index.html: ponto inicial
+- package.json: dependencias do projeto (oq precisa pra funcionar)
+- readme: documentação
+- vite.config: configuracao do vite (como o react roda)
+
+pastas:
+- Node_modules: instalacoes das dependencias do package.js
+- public: pasta para assets
+- src: pasta onde fica todo o codigo 
+    - usa o arq main.jsx que chama o app.jsx, onde realmente fica a aplicação
+
+
+Componentes (essencial)
+- parte da aplicação dividida do principal codigo dela
+- reutiliza elementos com o msm arquivo
