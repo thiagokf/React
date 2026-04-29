@@ -5,7 +5,7 @@ type Props = {
   onSquareClick: () => void
 }
 
-function Casa({ value, onSquareClick }: Props) {
+function Square({ value, onSquareClick }: Props) {
   return (
     <button className="square" onClick={onSquareClick}>
       {value}
@@ -13,4 +13,4 @@ function Casa({ value, onSquareClick }: Props) {
   )
 }
 
-export default Casa
+export default Square

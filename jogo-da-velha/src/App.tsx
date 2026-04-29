@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import Casa from './components/Casa'
+import Casa from './components/Square'
 
 type SquareValue = 'X' | 'O' | null
 
@@ -35,7 +35,7 @@ function Board() {
 
     return null
   }
-
+  
   function handleClick(index: number) {
     if (squares[index] || calculateWinner(squares)) {
       return
