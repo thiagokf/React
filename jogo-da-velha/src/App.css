@@ -1,8 +1,56 @@
-body{
-  align-items: center;
+* {
+  box-sizing: border-box;
 }
 
-button {
-  height: 30px;
-  width: 30px;
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.body {
+  width: min(100%, 250px);
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+}
+
+.body h3 {
+  margin: 0 0 20px;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+}
+
+.board-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.square,
+button.restart-button {
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.square {
+  width: 40px;
+  height: 40px;
+  font-size: 1.6rem;
+}
+
+
+button.restart-button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px 0;
+  font-size: 1rem;
+}
+
+button.restart-button:hover {
+  transform: translateY(-2px);
 }
