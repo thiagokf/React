@@ -1,0 +1,32 @@
+.body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem
+
+}
+
+.repos {
+    background-color: rgba(54, 54, 138, 0.527);
+    padding: 20px;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    gap: 30px;
+}
+
+.body a{
+    background-color: #4ed8c7;
+    transition: 0.3s;
+    padding: 10px;
+    border-radius: 6px;
+    color: #0e1129; 
+}
+
+.body h2{
+    text-align: center;
+}
+.body a:hover {
+    background-color: #3bb3a5;
+    transform: scale(1.02);
+}

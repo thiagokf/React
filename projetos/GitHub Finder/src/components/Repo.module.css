@@ -1,0 +1,74 @@
+.body {
+    background-color: #161b33;
+    border: 1px solid #2f364d; 
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 350px;
+    height: 220px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.body:hover {
+    border-color: #4ed8c7;
+}
+
+.body h3 {
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom: 0.2rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.leanguage {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #9ea3b0;
+    font-weight: 500;
+}
+
+.status {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.status .icons {
+    border: 1px solid #2f364d;
+    border-radius: 6px;
+    padding: 4px 10px;
+    background-color: rgba(248, 248, 248, 0.03);
+    font-size: 0.9rem;
+    gap: 0.8rem
+}
+
+.icons svg {
+    color: #4ed8c7; 
+    font-size: 1.1rem;
+}
+
+.link {
+    background-color: #4ed8c7; 
+    color: #0e1129; 
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 10px;
+    text-decoration: none;
+    justify-content: center; 
+    align-items: center;
+    transition: 0.3s;
+    display: flex;
+    gap: 0.5rem;
+    margin-top: auto; 
+}
+
+.link:hover {
+    background-color: #3bb3a5;
+    transform: scale(1.02);
+}

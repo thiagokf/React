@@ -30,4 +30,9 @@
 .search_container button {
     background-color: #0e1129;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+.search_container button:hover {
+    transform: scale(1.05);
 }

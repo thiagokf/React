@@ -8,6 +8,7 @@ const Home = () => {
   const [user, setUser] = useState<UserProps | null>(null)
   const [error, setError] = useState(false);
 
+
   const loadUser = async (userName: string) => {
     setError(false);
     setUser(null);
@@ -33,7 +34,6 @@ const Home = () => {
     setUser(userData)
   }
 
-  //
   return (
     <div>
       <Search loadUser={loadUser} />
