@@ -1,8 +1,8 @@
 import { useState } from "react"
-import type { UserProps } from '../types/user'
-import Search from '../components/Search'
-import User from '../components/User'
-import Erro from '../components/Erro'
+import type { UserProps } from '../../types/user'
+import Search from '../../components/Search'
+import User from '../../components/User'
+import Erro from '../../components/Erro'
 
 const Home = () => {
   const [user, setUser] = useState<UserProps | null>(null)

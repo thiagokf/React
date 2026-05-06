@@ -6,8 +6,8 @@ import App from './App.tsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 
 // pages
-import Home from "./routes/Home.tsx"
-import Repos from "./routes/Repos.tsx"
+import Home from "./routes/Home/index.tsx"
+import Repos from "./routes/Repos/index.tsx"
 
 const router = createBrowserRouter([
   {

@@ -3,7 +3,7 @@ import { FaRegStar } from "react-icons/fa";
 import { BiGitRepoForked } from "react-icons/bi";
 import { GoRepo } from "react-icons/go";
 
-import type { RepoProps } from "../types/repo"
+import type { RepoProps } from "../../types/repo"
 import classes from "./Repo.module.css"
 
 const Repo = ({

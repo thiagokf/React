@@ -1,9 +1,9 @@
 import { useParams } from "react-router-dom"
-import type { RepoProps } from "../types/repo"
+import type { RepoProps } from "../../types/repo"
 import { useState, useEffect } from 'react'
 import { Link } from "react-router-dom"
 
-import Repo from "../components/Repo"
+import Repo from "../../components/RepoCard"
 import classes from "./repos.module.css"
 
 const Repos = () => {
